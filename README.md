@@ -9,8 +9,15 @@ Du organisierst einen Markt oder ein Vereinsfest? Beschreibe deiner KI, was du v
 
 > „Unser Kinderflohmarkt ist am Samstag von 10 bis 14 Uhr in der Sporthalle. Was fehlt noch für den Eintrag?“
 
-## Vorschau
-Die direkte Verbindung ist über MCP möglich. Die Einträge in den Verzeichnissen von ChatGPT, Codex, Claude und Gemini stehen noch aus. Die Bearbeitung bestehender Termine und der Website-Abgleich sind in Vorbereitung.
+## Vorschau vom 18. Dezember 2026
+
+| Zugang | Stand |
+| --- | --- |
+| Claude Code, Codex und Gemini CLI | Die Installation ist getestet. Für die Anmeldung über den lokalen Browser benötigen die Programme noch die neue Serverversion. |
+| Remote-MCP über das Web | Der Server zeigt für die unterstützten Web-Adressen die Freigabeseite an. |
+| Öffentliche Verzeichnisse | Die Einträge bei Anthropic, OpenAI und Google stehen noch aus. |
+
+Bestehende Termine zu bearbeiten und die eigene Website abzugleichen ist in dieser Vorschau noch nicht allgemein verfügbar.
 
 ## Konto verbinden
 
