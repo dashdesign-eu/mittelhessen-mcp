@@ -1,0 +1,9 @@
+{
+  "name": "mittelhessen",
+  "version": "1.0.0",
+  "mcpServers": {
+    "mittelhessen": {
+      "httpUrl": "https://api.diestadt.app/mcp/account"
+    }
+  }
+}

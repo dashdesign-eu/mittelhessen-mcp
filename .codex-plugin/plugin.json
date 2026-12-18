@@ -1,0 +1,36 @@
+{
+  "name": "mittelhessen",
+  "version": "1.0.0",
+  "description": "Eigene Veranstaltungen in Mittelhessen finden und pflegen.",
+  "homepage": "https://mittelhessen.app",
+  "interface": {
+    "displayName": "mittelhessen.app",
+    "shortDescription": "Deine Events verwalten",
+    "longDescription": "Verknüpfe dein Mittelhessen-Konto und finde die Veranstaltungen, die du verwaltest. Prüfe Termine, ändere Öffnungszeiten oder melde freie Plätze für eine Ticketart. Du entscheidest, ob du nur lesen oder auch bearbeiten möchtest. Neue Events, Titel und Beschreibungen gehen zur Prüfung an die Redaktion. Die Angaben zeigen den gespeicherten Stand.",
+    "developerName": "Hessen App GmbH",
+    "category": "Productivity",
+    "websiteURL": "https://mittelhessen.app",
+    "supportURL": "https://mittelhessen.app/kontakt",
+    "privacyPolicyURL": "https://mittelhessen.app/datenschutz",
+    "termsOfServiceURL": "https://mittelhessen.app/agb",
+    "brandColor": "#006636",
+    "brandColorDark": "#A9DABA",
+    "logo": "./assets/icon.png",
+    "composerIcon": "./assets/icon.png",
+    "defaultPrompt": [
+      "Welche Veranstaltungen verwalte ich in Mittelhessen?",
+      "Prüfe, welche Öffnungszeiten für meinen Markt hinterlegt sind.",
+      "Hilf mir, den Buchungsstatus für den nächsten Termin zu ändern."
+    ],
+    "capabilities": [
+      "Read",
+      "Write"
+    ]
+  },
+  "author": {
+    "name": "Hessen App GmbH",
+    "url": "https://mittelhessen.app"
+  },
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
+}
