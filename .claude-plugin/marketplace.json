@@ -1,5 +1,15 @@
 {
   "name": "mittelhessen-app",
-  "owner": {"name": "Hessen App GmbH"},
-  "plugins": [{"name": "mittelhessen", "source": "./"}]
+  "owner": {
+    "name": "Hessen App GmbH"
+  },
+  "plugins": [
+    {
+      "name": "mittelhessen",
+      "source": "./"
+    }
+  ],
+  "metadata": {
+    "description": "Veranstaltungen mit der Mittelhessen-App einreichen und verwalten."
+  }
 }

@@ -3,5 +3,8 @@
   "version": "1.0.0",
   "description": "Verwalte deine Veranstaltungen in der Mittelhessen-App. Prüfe Termine und ändere Öffnungszeiten oder die Verfügbarkeit einzelner Tickets.",
   "homepage": "https://mittelhessen.app",
-  "author": {"name": "Hessen App GmbH"}
+  "author": {
+    "name": "Hessen App GmbH"
+  },
+  "privacyPolicyUrl": "https://mittelhessen.app/datenschutz"
 }
