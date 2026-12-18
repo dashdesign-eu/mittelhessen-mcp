@@ -1,0 +1,12 @@
+{
+  "name": "mittelhessen-app",
+  "interface": {"displayName": "mittelhessen.app"},
+  "plugins": [
+    {
+      "name": "mittelhessen",
+      "source": {"source": "local", "path": "./"},
+      "policy": {"installation": "AVAILABLE", "authentication": "ON_INSTALL"},
+      "category": "Productivity"
+    }
+  ]
+}

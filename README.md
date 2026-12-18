@@ -34,3 +34,30 @@ Eine Einreichung geht zur Prüfung an die Redaktion. Deine KI darf Änderungen e
 [Zur Mittelhessen-App](https://mittelhessen.app/) · [Support](https://mittelhessen.app/kontakt) · [Datenschutz](https://mittelhessen.app/datenschutz) · [AGB](https://mittelhessen.app/agb)
 
 Hessen App GmbH
+
+## Direkte Installation für Entwickler
+
+Die Pakete kommen aus dem öffentlichen Repository der Hessen App GmbH. Die Installation über GitHub ist unabhängig von der Prüfung durch die Anbieter. Die Anmeldung findet anschließend bei Mittelhessen statt.
+
+### Codex
+
+```sh
+codex plugin marketplace add dashdesign-eu/mittelhessen-mcp
+codex plugin add mittelhessen@mittelhessen-app
+```
+
+### Claude Code
+
+Ab Claude Code 2.1.275 kannst du die Quelle und das Plugin in einem Schritt hinzufügen.
+
+```text
+/plugin install mittelhessen --marketplace dashdesign-eu/mittelhessen-mcp
+```
+
+### Gemini CLI
+
+```sh
+gemini extensions install https://github.com/dashdesign-eu/mittelhessen-mcp
+```
+
+[Pakete und Versionshinweise](https://github.com/dashdesign-eu/mittelhessen-mcp/releases)

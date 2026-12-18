@@ -1,0 +1,5 @@
+{
+  "name": "mittelhessen-app",
+  "owner": {"name": "Hessen App GmbH"},
+  "plugins": [{"name": "mittelhessen", "source": "./"}]
+}
